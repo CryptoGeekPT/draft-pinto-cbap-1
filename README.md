@@ -1,5 +1,21 @@
 # CBAP-1 vector-manifest validator
 
+## Status
+
+The material in this repository is pinned to draft-pinto-cbap-1-00,
+the copy in `authority/draft-pinto-cbap-1-00.txt`. The validator checks
+that file against a frozen SHA-256 at startup.
+
+Revision -01 was published on 19 November 2026:
+https://datatracker.ietf.org/doc/draft-pinto-cbap-1/01/
+
+The inventory, schemas and validator have not been updated for -01 yet.
+Boundary numbers in this repository follow -00. In -01, a new B2
+covers verifier-local input validation, so -00 boundaries B2 through
+B21 are B3 through B22 in -01.
+
+## Validator
+
 Validates manifests against the v0.2 JSON Schema and
 `contract/VALIDATOR-INVARIANTS-v0.1.md`. Requires Python 3.10+.
 
