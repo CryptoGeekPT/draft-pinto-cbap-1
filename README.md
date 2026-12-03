@@ -76,3 +76,5 @@ All other original material in this repository is licensed under the BSD
 3-Clause License; see `LICENSE`.
 
 The [CBAP-1 -01 negative test vectors](vectors/cbap1-01-negative-v1/) are available in the vectors directory. The rest of this repository remains pinned to -00.
+
+The [v2 corpus](vectors/cbap1-01-negative-v2/) contains all 555 artifact, context and manifest files of v1 unchanged, with one additional vector. The [v1 directory](vectors/cbap1-01-negative-v1/) remains in place.
