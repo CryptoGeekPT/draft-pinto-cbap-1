@@ -1,0 +1,6832 @@
+[
+  {
+    "id": "C2-01",
+    "name": "ATP absent",
+    "lf": 1664,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "authorization_trust_profile_id": {
+        "kind": "invalid-synthetic-kind"
+      }
+    }
+  },
+  {
+    "id": "C2-02",
+    "name": "ATP non-bstr tstr",
+    "lf": 1664,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "tstr",
+        "text": "abc"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "tstr",
+        "text": "abc",
+        "invalid_transport_member": true
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-03",
+    "name": "ATP bstr width 31",
+    "lf": 1665,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "00000000000000000000000000000000000000000000000000000000000000"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "00000000000000000000000000000000000000000000000000000000000000",
+        "invalid_transport_member": true
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-04",
+    "name": "ATP exact opaque bstr 32",
+    "lf": 1209,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "invalid_transport_member": true
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-05",
+    "name": "trust_set absent",
+    "lf": 1666,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "invalid-synthetic-kind"
+      }
+    }
+  },
+  {
+    "id": "C2-06",
+    "name": "trust_set nonsequence",
+    "lf": 1666,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "tstr",
+        "text": "not-a-sequence"
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "tstr",
+        "text": "not-a-sequence",
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-07",
+    "name": "trust_set empty sequence",
+    "lf": 1666,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": []
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-08",
+    "name": "non-map trust entry",
+    "lf": 1668,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "null"
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "null"
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-09",
+    "name": "unknown trust entry member",
+    "lf": 1669,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "extra"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "extra"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-10",
+    "name": "role missing",
+    "lf": 1670,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-11",
+    "name": "role non-tstr",
+    "lf": 1670,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-12",
+    "name": "unknown tstr role permitted at B2",
+    "lf": 1676,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "external-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "external-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-13",
+    "name": "entry-kid missing",
+    "lf": 1671,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-14",
+    "name": "entry-kid non-bstr",
+    "lf": 1671,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-15",
+    "name": "key-value missing",
+    "lf": 1672,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-16",
+    "name": "key-value present but malformed for P07",
+    "lf": 1672,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "not-key"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "not-key"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-17",
+    "name": "forum authorization on nonforum",
+    "lf": 1675,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "id"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "id"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-18",
+    "name": "forum authorization nontext",
+    "lf": 1674,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "00"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "00"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-19",
+    "name": "forum authorization sequence of two",
+    "lf": 1674,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "sequence",
+                  "items": [
+                    {
+                      "kind": "tstr",
+                      "text": "a"
+                    },
+                    {
+                      "kind": "tstr",
+                      "text": "b"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "sequence",
+                  "items": [
+                    {
+                      "kind": "tstr",
+                      "text": "a"
+                    },
+                    {
+                      "kind": "tstr",
+                      "text": "b"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-20",
+    "name": "forum authorization absent allowed",
+    "lf": 1674,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-21",
+    "name": "forum authorization one exact tstr",
+    "lf": 1674,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "https://forum.example/"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "https://forum.example/"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-22",
+    "name": "intra-entry first-failure: unknown member plus wrong role",
+    "lf": 1669,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "extra"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "extra"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-23",
+    "name": "inter-entry first-failure at index zero",
+    "lf": 1667,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-24",
+    "name": "inter-entry first-failure at index one",
+    "lf": 1667,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "01"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-25",
+    "name": "null present distinct from missing",
+    "lf": 1188,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "null"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "null",
+        "invalid_transport_member": true
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-26",
+    "name": "typed verification_time integer",
+    "lf": 1654,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5",
+        "invalid_transport_member": true
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-27",
+    "name": "text 5 is B1 type failure",
+    "lf": 1658,
+    "accept": {
+      "verification_time": {
+        "kind": "tstr",
+        "text": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "tstr",
+        "text": "5",
+        "invalid_transport_member": true
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-28",
+    "name": "negative verification_time",
+    "lf": 1654,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "-1"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "-1",
+        "invalid_transport_member": true
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-29",
+    "name": "verification_time above uint64",
+    "lf": 1654,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "18446744073709551616"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "18446744073709551616",
+        "invalid_transport_member": true
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-30",
+    "name": "duplicate role and entry-kid matches",
+    "lf": 1252,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-31",
+    "name": "same kid under other role",
+    "lf": 1258,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "executor-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "executor-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-32",
+    "name": "selected COSE_Key alg absent",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-33",
+    "name": "selected COSE_Key alg=-19",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "3"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "-19"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "3"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "-19"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-34",
+    "name": "selected COSE_Key alg other",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "3"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "-7"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "3"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "-7"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-35",
+    "name": "selected COSE_Key kty not 1",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "2"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "2"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-36",
+    "name": "selected COSE_Key crv not 6",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "7"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "7"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-37",
+    "name": "selected COSE_Key x width 31",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "55555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "55555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-38",
+    "name": "selected COSE_Key x exact 32",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-39",
+    "name": "nonmatching malformed key-value does not prefilter",
+    "lf": 1252,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "32"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "malformed"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "32"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "malformed"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-40",
+    "name": "nonmatching structurally invalid entry still B2",
+    "lf": 1672,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "32"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "32"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-41",
+    "name": "forum member null present",
+    "lf": 1674,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "forum-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "forum-id-authorization"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-42",
+    "name": "role null present",
+    "lf": 1670,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-43",
+    "name": "entry key-value null present",
+    "lf": 1672,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-44",
+    "name": "trust entry has nontext unknown member key",
+    "lf": 1669,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "integer",
+                  "decimal": "99"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "integer",
+                  "decimal": "99"
+                },
+                "value": {
+                  "kind": "null"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": []
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-45",
+    "name": "opaque ATP comparison distinct 32-byte value",
+    "lf": 1808,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "2323232323232323232323232323232323232323232323232323232323232323"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "2323232323232323232323232323232323232323232323232323232323232323",
+        "invalid_transport_member": true
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-46",
+    "name": "literal bool is distinct from integer",
+    "lf": 1654,
+    "accept": {
+      "verification_time": {
+        "kind": "bool",
+        "value": true
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "bool",
+        "value": true,
+        "invalid_transport_member": true
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "bstr",
+                        "hex": "5555555555555555555555555555555555555555555555555555555555555555"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2-47",
+    "name": "COSE_Key present but x has wrong type",
+    "lf": 1596,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "tstr",
+                        "text": "wrong"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "map",
+                  "entries": [
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "1"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-1"
+                      },
+                      "value": {
+                        "kind": "integer",
+                        "decimal": "6"
+                      }
+                    },
+                    {
+                      "key": {
+                        "kind": "integer",
+                        "decimal": "-2"
+                      },
+                      "value": {
+                        "kind": "tstr",
+                        "text": "wrong"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  },
+  {
+    "id": "C2-48",
+    "name": "COSE_Key value other CBOR abstract type",
+    "lf": 1672,
+    "accept": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "float16",
+                  "bits": "7e00"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reject": {
+      "verification_time": {
+        "kind": "integer",
+        "decimal": "5"
+      },
+      "authorization_trust_profile_id": {
+        "kind": "bstr",
+        "hex": "1212121212121212121212121212121212121212121212121212121212121212"
+      },
+      "trust_set": {
+        "kind": "sequence",
+        "items": [
+          {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "role"
+                },
+                "value": {
+                  "kind": "tstr",
+                  "text": "issuer-role"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "entry-kid"
+                },
+                "value": {
+                  "kind": "bstr",
+                  "hex": "31"
+                }
+              },
+              {
+                "key": {
+                  "kind": "tstr",
+                  "text": "key-value"
+                },
+                "value": {
+                  "kind": "float16",
+                  "bits": "7e00"
+                }
+              }
+            ]
+          }
+        ],
+        "invalid_transport_member": true
+      }
+    }
+  }
+]

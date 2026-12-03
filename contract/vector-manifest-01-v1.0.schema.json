@@ -1,0 +1,434 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CBAP-1 -01 vector manifest v1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "vector_id",
+    "class",
+    "authority",
+    "authority_sha256",
+    "verification_context",
+    "verification_context_sha256",
+    "artifact",
+    "sha256",
+    "expected_reason",
+    "expected_result"
+  ],
+  "properties": {
+    "vector_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "class": {
+      "enum": [
+        "positive",
+        "verifier-negative"
+      ]
+    },
+    "authority": {
+      "const": "draft-pinto-cbap-1-01"
+    },
+    "authority_sha256": {
+      "const": "abc09260c9034708c747ee268f7c884780fc61d35bc688d75b27e48a3de93279"
+    },
+    "verification_context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_context_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "artifact": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "target_surface": {
+      "type": "string",
+      "enum": [
+        "B1.P01",
+        "B2.P01",
+        "B2.P02",
+        "B2.P03",
+        "B2.P04",
+        "B2.P05",
+        "B2.P06",
+        "B2.P07",
+        "B2.P08",
+        "B3.P01",
+        "B3.P02",
+        "B3.P03",
+        "B4.P01",
+        "B4.P02",
+        "B4.P03",
+        "B4.P04",
+        "B4.P05",
+        "B5.P01",
+        "B5.P02",
+        "B5.P03",
+        "B5.P04",
+        "B6.P01",
+        "B6.P02",
+        "B6.P03",
+        "B6.P04",
+        "B6.P05",
+        "B6.P06",
+        "B6.P07",
+        "B6.P08",
+        "B7.P01",
+        "B7.P02",
+        "B7.P03",
+        "B7.P04",
+        "B7.P05",
+        "B7.P06",
+        "B7.P07",
+        "B7.P08",
+        "B8.P01",
+        "B8.P02",
+        "B8.P03",
+        "B8.P04",
+        "B8.P05",
+        "B8.P06",
+        "B8.P07",
+        "B8.P08",
+        "B9.P01",
+        "B9.P02",
+        "B9.P03",
+        "B9.P04",
+        "B9.P05",
+        "B9.P06",
+        "B9.P07",
+        "B9.P08",
+        "B10.P01",
+        "B10.P02",
+        "B10.P03",
+        "B10.P04",
+        "B10.P05",
+        "B10.P06",
+        "B10.P07",
+        "B10.P08",
+        "B11.P01",
+        "B12.P01",
+        "B13.P01",
+        "B13.P02",
+        "B13.P03",
+        "B13.P04",
+        "B14.P01",
+        "B14.P02",
+        "B14.P03",
+        "B14.P04",
+        "B14.P05",
+        "B14.P06",
+        "B14.P07",
+        "B14.P08",
+        "B14.P09",
+        "B15.P01",
+        "B15.P02",
+        "B15.P03",
+        "B16.P01",
+        "B16.P02",
+        "B16.P03",
+        "B17.P01",
+        "B17.P02",
+        "B18.P01",
+        "B18.P02",
+        "B19.P01",
+        "B19.P02",
+        "B20.P01",
+        "B21.P01",
+        "B22.P01",
+        "B22.P02",
+        "B22.P03",
+        "B22.P04",
+        "B22.P05",
+        "B22.P06"
+      ]
+    },
+    "uri_instance_kind": {
+      "enum": [
+        "affected-party-discovery-uri",
+        "other-required-uri"
+      ]
+    },
+    "expected_reason": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/reason_code"
+        }
+      ]
+    },
+    "expected_result": {
+      "$ref": "#/$defs/structured_result"
+    }
+  },
+  "$defs": {
+    "reason_code": {
+      "type": "string",
+      "enum": [
+        "verification_time_invalid",
+        "local_input_invalid",
+        "outer_encoding_invalid",
+        "bundle_schema_invalid",
+        "policy_set_invalid",
+        "cpo_invalid",
+        "forum_acceptance_invalid",
+        "authorization_invalid",
+        "executor_verification_invalid",
+        "execution_record_invalid",
+        "cpo_binding_mismatch",
+        "acceptance_binding_mismatch",
+        "action_digest_mismatch",
+        "profile_binding_mismatch",
+        "authorization_projection_mismatch",
+        "forum_terms_mismatch",
+        "authorization_digest_mismatch",
+        "executor_verification_mismatch",
+        "execution_record_mismatch",
+        "executor_ordering_invalid",
+        "filing_deadline_overflow",
+        "filing_horizon_invalid"
+      ]
+    },
+    "structured_result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "binding",
+        "pre_execution_evidence",
+        "discoverability",
+        "forum_acknowledgement",
+        "forum_operational_status",
+        "selection_provenance",
+        "access_binding",
+        "notice_evidence",
+        "retrievability",
+        "filing_window_status",
+        "policy_freshness",
+        "declared_effect",
+        "effect_acceptance",
+        "effect_trigger",
+        "effect_ordering",
+        "effect_application",
+        "reasons"
+      ],
+      "properties": {
+        "binding": {
+          "type": "string",
+          "enum": [
+            "valid",
+            "invalid",
+            "indeterminate"
+          ]
+        },
+        "pre_execution_evidence": {
+          "type": "string",
+          "enum": [
+            "executor_attested",
+            "invalid",
+            "indeterminate"
+          ]
+        },
+        "discoverability": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "incomplete",
+            "indeterminate"
+          ]
+        },
+        "forum_acknowledgement": {
+          "type": "string",
+          "enum": [
+            "valid_exact",
+            "invalid_scope",
+            "invalid",
+            "indeterminate"
+          ]
+        },
+        "forum_operational_status": {
+          "type": "string",
+          "enum": [
+            "not_checked"
+          ]
+        },
+        "selection_provenance": {
+          "type": "string",
+          "enum": [
+            "unilateral",
+            "indeterminate"
+          ]
+        },
+        "access_binding": {
+          "type": "string",
+          "enum": [
+            "valid",
+            "invalid",
+            "indeterminate"
+          ]
+        },
+        "notice_evidence": {
+          "type": "string",
+          "enum": [
+            "not_claimed",
+            "indeterminate"
+          ]
+        },
+        "retrievability": {
+          "type": "string",
+          "enum": [
+            "not_checked"
+          ]
+        },
+        "filing_window_status": {
+          "type": "string",
+          "enum": [
+            "not_open",
+            "open",
+            "closed",
+            "indeterminate"
+          ]
+        },
+        "policy_freshness": {
+          "type": "string",
+          "enum": [
+            "indeterminate"
+          ]
+        },
+        "declared_effect": {
+          "type": "string",
+          "enum": [
+            "none",
+            "indeterminate"
+          ]
+        },
+        "effect_acceptance": {
+          "type": "string",
+          "enum": [
+            "not_required",
+            "indeterminate"
+          ]
+        },
+        "effect_trigger": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "indeterminate"
+          ]
+        },
+        "effect_ordering": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "indeterminate"
+          ]
+        },
+        "effect_application": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "indeterminate"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reason_code"
+          },
+          "maxItems": 1
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "class": {
+            "const": "positive"
+          }
+        },
+        "required": [
+          "class"
+        ]
+      },
+      "then": {
+        "properties": {
+          "expected_reason": {
+            "const": null
+          },
+          "expected_result": {
+            "properties": {
+              "reasons": {
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "target_surface"
+              ]
+            },
+            {
+              "required": [
+                "uri_instance_kind"
+              ]
+            }
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "target_surface"
+        ],
+        "properties": {
+          "expected_reason": {
+            "$ref": "#/$defs/reason_code"
+          },
+          "expected_result": {
+            "properties": {
+              "reasons": {
+                "minItems": 1,
+                "maxItems": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "target_surface": {
+            "const": "B14.P06"
+          }
+        },
+        "required": [
+          "target_surface"
+        ]
+      },
+      "then": {
+        "required": [
+          "uri_instance_kind"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "uri_instance_kind"
+          ]
+        }
+      }
+    }
+  ]
+}
