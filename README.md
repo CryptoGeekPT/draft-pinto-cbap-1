@@ -1,4 +1,4 @@
-# CBAP-1 vector-manifest validator
+# CBAP-1 draft, inventory, contract, test vectors, structural validator
 
 ## Status
 
@@ -56,7 +56,7 @@ Run validation on one manifest and run the schema tests:
 & $validatorPython -B tests/test_schema_01_v1.py
 ```
 
-Both published corpora validate with this structural validator:
+The v1 and v2 corpora validate with this structural validator:
 185 of 185 manifests in v1 and 186 of 186 in v2.
 
 ## Historical -00 set
@@ -83,8 +83,13 @@ The [CBAP-1 -01 negative test vectors](vectors/cbap1-01-negative-v1/) are availa
 
 The [v2 corpus](vectors/cbap1-01-negative-v2/) contains all 555 artifact, context and manifest files of v1 unchanged, with one additional vector. The [v1 directory](vectors/cbap1-01-negative-v1/) remains in place.
 
-Both corpora use the -01 authority. v1 contains 182 negative vectors
+v1 and v2 use the -01 authority. v1 contains 182 negative vectors
 and 3 positive controls; v2 contains 183 negative vectors and 3
 positive controls. Their READMEs remain as published. Their statements
 that the -01 inventory was not yet in the repository were true at the
 time of publication.
+
+The [v3 corpus](vectors/cbap1-01-negative-v3/) contains all 558
+artifact, context and manifest files of v2 unchanged, and 34
+additional cases (23 negative vectors and 11 positive controls).
+The v1 and v2 directories remain in place.
