@@ -15,6 +15,16 @@ Boundary numbers in the historical set follow -00. In -01, a new B2
 covers verifier-local input validation, so -00 boundaries B2 through
 B21 are B3 through B22 in -01.
 
+Revision -02 was published on 5 December 2026:
+https://datatracker.ietf.org/doc/draft-pinto-cbap-1/02/
+Its text is `authority/draft-pinto-cbap-1-02.txt` (135154 bytes,
+SHA-256
+`618b36387e5814474d20427bd343b3c47513202a80769a7342c19d8b9030dfe7`).
+The inventory, contract, schemas, structural validator and v1, v2
+and v3 corpora remain pinned to -01. Revision -02 does not change
+the expected result of any of the 220 v3 cases. The v1 and v2
+manifests are byte-for-byte identical to their counterparts in v3.
+
 ## Current -01 set
 
 - [Normative surface inventory](authority/CBAP-1-NORMATIVE-SURFACE-INVENTORY-PUBLIC-v1.1.md)
@@ -56,8 +66,8 @@ Run validation on one manifest and run the schema tests:
 & $validatorPython -B tests/test_schema_01_v1.py
 ```
 
-The v1 and v2 corpora validate with this structural validator:
-185 of 185 manifests in v1 and 186 of 186 in v2.
+The v1, v2 and v3 corpora validate with this structural validator:
+185 of 185 manifests in v1, 186 of 186 in v2, and 220 of 220 in v3.
 
 ## Historical -00 set
 
@@ -70,8 +80,9 @@ They belong to the -00 authority, not the current -01 set.
 
 ## Licensing
 
-The Internet-Drafts in `authority/draft-pinto-cbap-1-00.txt` and
-`authority/draft-pinto-cbap-1-01.txt` are subject to the copyright and
+The Internet-Drafts in `authority/draft-pinto-cbap-1-00.txt`,
+`authority/draft-pinto-cbap-1-01.txt` and
+`authority/draft-pinto-cbap-1-02.txt` are subject to the copyright and
 licensing terms stated in those documents.
 
 All other original material in this repository is licensed under the BSD
