@@ -104,3 +104,9 @@ The [v3 corpus](vectors/cbap1-01-negative-v3/) contains all 558
 artifact, context and manifest files of v2 unchanged, and 34
 additional cases (23 negative vectors and 11 positive controls).
 The v1 and v2 directories remain in place.
+
+The [P08 subconditions file](vectors/p08-subconditions-01-v1.0.json)
+is informative. For each P08 signature case in the three -01 corpora,
+it lists the first subcondition that fails in the order specified by
+Section 5.2 of -01. The file is 2094 bytes and its SHA-256 is
+`6841f564810e19e0f0aac2a8b1f5d26a82903c814bfdf26b23485afd363a4cc1`.

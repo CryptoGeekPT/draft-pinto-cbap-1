@@ -1,0 +1,99 @@
+{
+  "authority": "draft-pinto-cbap-1-01",
+  "authority_sha256": "abc09260c9034708c747ee268f7c884780fc61d35bc688d75b27e48a3de93279",
+  "section": "5.2",
+  "informative": true,
+  "note": "This file does not change any expected result or reason.",
+  "cases": [
+    {
+      "vector_id": "b6-p08-signature-flip",
+      "target_surface": "B6.P08",
+      "first_failing_subcondition": 6,
+      "corpora": [
+        "v1",
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b7-p08-signature-flip",
+      "target_surface": "B7.P08",
+      "first_failing_subcondition": 6,
+      "corpora": [
+        "v1",
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b8-p08-signature-flip",
+      "target_surface": "B8.P08",
+      "first_failing_subcondition": 6,
+      "corpora": [
+        "v1",
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b9-p08-signature-flip",
+      "target_surface": "B9.P08",
+      "first_failing_subcondition": 6,
+      "corpora": [
+        "v1",
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b10-p08-signature-flip",
+      "target_surface": "B10.P08",
+      "first_failing_subcondition": 6,
+      "corpora": [
+        "v1",
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b6-p08-s-not-below-l",
+      "target_surface": "B6.P08",
+      "first_failing_subcondition": 3,
+      "corpora": [
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b6-p08-a-identity",
+      "target_surface": "B6.P08",
+      "first_failing_subcondition": 4,
+      "corpora": [
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b6-p08-a-mixed-order",
+      "target_surface": "B6.P08",
+      "first_failing_subcondition": 4,
+      "corpora": [
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b6-p08-r-identity",
+      "target_surface": "B6.P08",
+      "first_failing_subcondition": 5,
+      "corpora": [
+        "v3"
+      ]
+    },
+    {
+      "vector_id": "b6-p08-r-mixed-order",
+      "target_surface": "B6.P08",
+      "first_failing_subcondition": 5,
+      "corpora": [
+        "v3"
+      ]
+    }
+  ]
+}
